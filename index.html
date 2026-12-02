@@ -1,8 +1,53 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="A developer portfolio featuring three interactive web projects."><title>Hashim Majeed</title><link rel="stylesheet" href="./style.css"></head>
-<body class="portfolio"><header><a href="./">HM / Hashim Majeed</a><a href="#work">Projects</a></header><main><section class="hero"><div class="eyebrow">Developer portfolio</div><h1>Hashim Majeed</h1><p>Three web projects exploring how people organize work, shop online, and manage customer support.</p><a href="#work">Explore the projects ↓</a></section>
-<section id="work"><h2>Selected projects</h2><div class="grid">
-<article class="card project"><div class="tile" aria-hidden="true"></div><h3>Taskflow</h3><p>A Kanban board that takes tasks from idea to done.</p><a href="../taskflow/">Open Taskflow ↗</a></article>
-<article class="card project"><div class="tile" aria-hidden="true"></div><h3>ShopSphere</h3><p>A storefront prototype with a searchable catalog and cart.</p><a href="../shopsphere/">Open ShopSphere ↗</a></article>
-<article class="card project"><div class="tile" aria-hidden="true"></div><h3>ConnectDesk</h3><p>A support inbox for triaging tickets and recording replies.</p><a href="../connectdesk/">Open ConnectDesk ↗</a></article>
-</div></section></main><footer>Hashim Majeed</footer></body></html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10100f">
+  <meta name="description" content="Hashim Majeed’s web projects. Try Taskflow, ShopSphere and ConnectDesk, or read the source on GitHub.">
+  <title>Hashim Majeed — Selected work</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header>
+    <a class="signature" href="./" aria-label="Hashim Majeed, home">hm<span>.</span></a>
+    <nav aria-label="Main navigation"><a href="#work">Work</a><a href="https://github.com/hashimsbaloch-debug">GitHub ↗</a></nav>
+  </header>
+  <main>
+    <section class="cover" aria-labelledby="name">
+      <div class="intro">
+        <p class="label"><i></i> Web developer</p>
+        <h1 id="name">Hashim<br><em>Majeed</em><span>.</span></h1>
+      </div>
+      <img class="knot" src="./trefoil.webp" alt="" width="1050" height="900">
+    </section>
+    <section id="work">
+      <div class="section-head"><h2>Selected work</h2><span>2026</span></div>
+      <div class="projects">
+        <article>
+          <a class="poster board" href="../taskflow/" aria-label="Open Taskflow">
+            <div class="mini" aria-hidden="true"><b>To do</b><strong>In progress</strong><b>Done</b><span>Sketch layout</span><span>Build navigation</span><span>Define scope</span></div>
+          </a>
+          <h3><a href="../taskflow/">Taskflow ↗</a></h3><p>A three-column board for the work on your desk. Add a task, set its priority, and move it along.</p>
+          <a class="source" href="https://github.com/hashimsbaloch-debug/taskflow">View source</a>
+        </article>
+        <article>
+          <a class="poster shop" href="../shopsphere/" aria-label="Open ShopSphere">
+            <div class="receipt" aria-hidden="true"><b>ShopSphere</b><div>Grid Notebook <span>$12</span></div><div>Canvas Tech Pouch <span>$24</span></div><strong>Total <span>$36</span></strong></div>
+          </a>
+          <h3><a href="../shopsphere/">ShopSphere ↗</a></h3><p>A small desk-and-travel shop. Filter the catalog, change quantities, and try a demo checkout.</p>
+          <a class="source" href="https://github.com/hashimsbaloch-debug/shopsphere">View source</a>
+        </article>
+        <article>
+          <a class="poster desk" href="../connectdesk/" aria-label="Open ConnectDesk">
+            <div class="ticket" aria-hidden="true"><small>SUPPORT INBOX</small><b>Update an<br>invoice address</b><span>● Open</span></div>
+          </a>
+          <h3><a href="../connectdesk/">ConnectDesk ↗</a></h3><p>A support inbox you can try from either end. Open a ticket, write a reply, then mark it resolved.</p>
+          <a class="source" href="https://github.com/hashimsbaloch-debug/connectdesk">View source</a>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer>Hashim Majeed <a href="#name">Back to top ↑</a></footer>
+</body>
+</html>
