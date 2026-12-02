@@ -11,13 +11,13 @@
 <body>
   <header>
     <a class="signature" href="./" aria-label="Hashim Majeed, home">hm<span>.</span></a>
-    <nav aria-label="Main navigation"><a href="#work">Work</a><a href="https://github.com/hashimsbaloch-debug">GitHub ↗</a></nav>
+    <nav aria-label="Main navigation"><a href="#work">Work</a><a href="#walkthrough">Walkthroughs</a><a href="https://github.com/hashimsbaloch-debug">GitHub ↗</a></nav>
   </header>
   <main>
     <section class="cover" aria-labelledby="name">
       <div class="intro">
         <p class="label"><i></i> Web developer</p>
-        <h1 id="name">Hashim<br><em>Majeed</em><span>.</span></h1>
+        <h1 id="name">Hashim<br><em>Majeed</em><span>.</span></h1><p class="intro-note">Boards, storefronts, and support tools.<br>Three small web apps you can put to work.</p>
       </div>
       <img class="knot" src="./trefoil.webp" alt="" width="1050" height="900">
     </section>
@@ -47,7 +47,19 @@
         </article>
       </div>
     </section>
+    <section id="walkthrough" aria-labelledby="walk-title">
+      <div class="section-head"><h2 id="walk-title">Inside the projects</h2></div>
+      <div class="bench">
+        <div class="notes"><label for="project">Choose a walkthrough</label>
+          <select id="project"><option value="taskflow">Taskflow</option><option value="shopsphere">ShopSphere</option><option value="connectdesk">ConnectDesk</option></select>
+          <h3 id="scenario">Break a task into steps</h3><ol id="steps"><li>Open a task’s checklist and add two steps.</li><li>Check off a step and watch the progress bar update.</li><li>Move the task into Done when the work is complete.</li></ol>
+          <a id="full-project" href="../taskflow/">Open full project ↗</a>
+        </div>
+        <div class="viewport"><div class="frame-head"><span class="light"></span><span id="frame-name">Taskflow · Live preview</span></div><iframe id="demo" loading="lazy" title="Taskflow live preview" src="../taskflow/"></iframe></div>
+      </div>
+    </section>
   </main>
   <footer>Hashim Majeed <a href="#name">Back to top ↑</a></footer>
+  <script src="./walkthrough.js" defer></script>
 </body>
 </html>
